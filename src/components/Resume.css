@@ -1,0 +1,50 @@
+.resume {
+  background-color: var(--bg-secondary);
+}
+
+.resume-content {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.resume-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.resume-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2.5rem;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-family: 'Courier New', monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--primary-color);
+}
+
+.resume-download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 768px) {
+  .resume-description {
+    font-size: 1rem;
+  }
+
+  .resume-download-btn {
+    padding: 0.875rem 2rem;
+    font-size: 1rem;
+  }
+}
+

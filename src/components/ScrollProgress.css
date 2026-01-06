@@ -1,0 +1,55 @@
+.scroll-progress-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0.5rem 1rem;
+}
+
+.scroll-progress-text {
+  font-size: 0.75rem;
+  font-family: 'Courier New', monospace;
+  color: #9ca3af;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+[data-theme='dark'] .scroll-progress-text {
+  color: #9ca3af;
+}
+
+.scroll-progress-bar {
+  width: 100%;
+  height: 2px;
+  background-color: rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme='dark'] .scroll-progress-bar {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.scroll-progress-fill {
+  height: 100%;
+  background-color: var(--text-primary);
+  transition: width 0.1s ease;
+}
+
+[data-theme='dark'] .scroll-progress-fill {
+  background-color: var(--primary-color);
+}
+
+[data-theme='dark'] .scroll-progress-container {
+  background-color: var(--bg-primary);
+  border-bottom-color: var(--border-color);
+}
+
+[data-theme='dark'] .scroll-progress-fill {
+  background: linear-gradient(90deg, #6de3cf, #6de3cf);
+}
+

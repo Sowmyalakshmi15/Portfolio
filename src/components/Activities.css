@@ -1,0 +1,66 @@
+.activities {
+  background-color: var(--bg-primary);
+}
+
+.activities-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.activities-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.activity-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  background-color: var(--bg-secondary);
+  padding: 1.5rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--primary-color);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+[data-theme='dark'] .activity-item {
+  background-color: transparent;
+}
+
+.activity-item:hover {
+  transform: translateX(4px);
+  border-left-color: var(--secondary-color);
+}
+
+.activity-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background-color: var(--primary-color);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.activity-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .activity-item {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .activity-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+

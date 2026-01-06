@@ -1,0 +1,44 @@
+.avatar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.avatar-svg {
+  width: 400px;
+  height: 400px;
+  color: #1f2933;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.avatar-svg.focused {
+  transform: scale(1.05);
+}
+
+[data-theme='dark'] .avatar-svg {
+  color: #6de3cf;
+}
+
+[data-theme='dark'] .avatar-svg.focused {
+  color: #6de3cf;
+}
+
+@media (max-width: 968px) {
+  .avatar-svg {
+    width: 320px;
+    height: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .avatar-container {
+    padding: 1rem;
+  }
+
+  .avatar-svg {
+    width: 280px;
+    height: 280px;
+  }
+}
+
